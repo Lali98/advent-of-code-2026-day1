@@ -15,12 +15,12 @@ fun main() {
         }
     }
 
-    val topThree = numbers.toList().sortedByDescending { it.second }.take(3)
+    val leastCommonThree = numbers.toList().sortedBy { it.second }.take(3)
 
-    var answer: Int = topThree[0].first
+    var answer: Int = leastCommonThree[0].first
 
-    for (i in 1 until topThree.size) {
-        answer *= topThree[i].first
+    for (i in 1 until leastCommonThree.size) {
+        answer *= leastCommonThree[i].first
     }
 
     println(answer)
