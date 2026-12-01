@@ -1,4 +1,4 @@
-# 🎄 Advent of Code 2026 – Day 1: Dusty Shed
+# 🎄 Advent of Code 2026 - Day 1: Dusty Shed
 
 Ez a repository az **Advent of Code 2026 - 1. nap** feladatainak saját, Kotlin nyelven készített megoldásait tartalmazza.
 
@@ -50,8 +50,8 @@ A fájlt a saját Advent of Code inputoddal kell feltölteni a program futtatás
 
 A feladat két része külön commitként került a repository-ba:
 
-- `Advent of Code 2026 – Day1/1`
-- `Advent of Code 2026 – Day1/2`
+- `Advent of Code 2026 - Day1/1`
+- `Advent of Code 2026 - Day1/2`
 
 Ez lehetővé teszi a megoldás fejlődésének és a két rész közötti változtatásoknak a nyomon követését.
 
@@ -61,4 +61,4 @@ Ez lehetővé teszi a megoldás fejlődésének és a két rész közötti vált
 
 További információk és a feladatok az Advent of Code hivatalos oldalán:
 
-[Advent of Code – Day 1: Dusty Shed](https://adventofcode.com/2026/day/1)
+[Advent of Code - Day 1: Dusty Shed](https://adventofcode.com/2026/day/1)
